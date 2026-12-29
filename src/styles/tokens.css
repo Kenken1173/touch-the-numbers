@@ -1,0 +1,128 @@
+:root {
+  /* Typography */
+  --font-ui: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+  --font-num: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Concentric Radii */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+
+  --r-key: 11px;
+  --r-key-dense: 8px;
+  --p-well: 8px;
+  --r-well: calc(var(--r-key) + var(--p-well));
+  --p-shell: 16px;
+  --r-shell: calc(var(--r-well) + var(--p-shell));
+
+  --r-cta: 12px;
+  --p-modal: 16px;
+  --r-modal: calc(var(--r-cta) + var(--p-modal));
+
+  /* Palette — Cool Aluminum Chassis & Matte Slate Instrument */
+  --bg-page-top: #F2F4F8;
+  --bg-page-bottom: #E4E9F1;
+
+  --shell-top: #EDF0F5;
+  --shell-bottom: #E1E6EE;
+  --shell-ink: #18202C;
+  --shell-ink-muted: #5C6778;
+
+  --instrument-top: #1A2029;
+  --instrument-bottom: #212834;
+  --instrument-ink: #F4F6F9;
+  --instrument-accent: #60A5FA;
+  --instrument-divider: rgba(255, 255, 255, 0.12);
+  --instrument-flash: #3B181C;
+
+  --well-bg: #D7DDE6;
+  --slot-bg: rgba(15, 23, 42, 0.045);
+
+  --key-top: #FFFFFF;
+  --key-mid: #F4F6FA;
+  --key-bottom: #ECEFF5;
+  --key-ink: #141B26;
+  --key-hidden-ink: #B2BCCB;
+
+  --cta-top: #283140;
+  --cta-bottom: #1B222D;
+  --cta-hover-top: #303B4D;
+  --cta-hover-bottom: #202835;
+  --cta-active-bg: #171D27;
+  --cta-ink: #F8FAFC;
+  --cta-indicator: #60A5FA;
+
+  --danger-top: #F87171;
+  --danger-bottom: #DC2626;
+  --danger-ink: #F87171;
+
+  --pill-good-bg: #E0ECFF;
+  --pill-good-ink: #1D4ED8;
+  --pill-miss-bg: #FEE2E2;
+  --pill-miss-ink: #B91C1C;
+
+  --scrim-bg: rgba(15, 23, 36, 0.38);
+  --modal-top: #FFFFFF;
+  --modal-bottom: #F8FAFC;
+  --modal-well: #F1F4F9;
+
+  /* Elevation & Unified Top-Down Lighting */
+  --shadow-shell:
+    inset 0 1px 0 rgba(255, 255, 255, 0.94),
+    0 1px 2px rgba(15, 23, 42, 0.08),
+    0 18px 40px -10px rgba(15, 23, 42, 0.14);
+
+  --shadow-instrument:
+    inset 0 2px 6px rgba(0, 0, 0, 0.35),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06),
+    0 1px 0 rgba(255, 255, 255, 0.8);
+
+  --shadow-well:
+    inset 0 2px 5px rgba(15, 23, 42, 0.11),
+    inset 0 0 0 1px rgba(15, 23, 42, 0.045),
+    0 1px 0 rgba(255, 255, 255, 0.8);
+
+  --shadow-key:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    inset 0 -1.5px 2px rgba(15, 23, 42, 0.06),
+    0 2px 3px rgba(15, 23, 42, 0.12),
+    0 4px 8px -2px rgba(15, 23, 42, 0.1),
+    0 0 0 0.5px rgba(15, 23, 42, 0.07);
+
+  --shadow-key-active:
+    inset 0 1px 2px rgba(15, 23, 42, 0.1),
+    0 1px 1px rgba(15, 23, 42, 0.08),
+    0 0 0 0.5px rgba(15, 23, 42, 0.08);
+
+  --shadow-key-hidden:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 1px 2px rgba(15, 23, 42, 0.07),
+    0 0 0 0.5px rgba(15, 23, 42, 0.05);
+
+  --shadow-modal:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 0 0 1px rgba(15, 23, 42, 0.06),
+    0 20px 44px -8px rgba(15, 23, 42, 0.26),
+    0 4px 10px -2px rgba(15, 23, 42, 0.08);
+
+  --shadow-cta:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.16),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.35),
+    inset 0 0 0 0.5px rgba(255, 255, 255, 0.08),
+    0 1px 2px rgba(15, 23, 42, 0.18),
+    0 8px 18px -4px rgba(15, 23, 42, 0.32);
+
+  --shadow-cta-hover:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.2),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.35),
+    0 2px 4px rgba(15, 23, 42, 0.2),
+    0 10px 22px -4px rgba(15, 23, 42, 0.36);
+
+  --shadow-cta-active:
+    inset 0 1.5px 3px rgba(0, 0, 0, 0.4),
+    0 1px 2px rgba(15, 23, 42, 0.16);
+
+  --focus-ring: 0 0 0 2.5px rgba(96, 165, 250, 0.6);
+}
